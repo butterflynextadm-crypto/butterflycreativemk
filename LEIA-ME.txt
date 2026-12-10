@@ -1,0 +1,4 @@
+Versão plana: TODOS os arquivos ficam juntos, sem pastas.
+No GitHub: Add file > Upload files > selecione todos os arquivos deste zip (já extraído) > Commit changes.
+Endereço: https://butterflycreativemk.netlify.app/
+Trocar WhatsApp: procure 5564992081180 em index.html.
