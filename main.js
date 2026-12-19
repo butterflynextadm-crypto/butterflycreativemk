@@ -149,27 +149,60 @@
     });
   }
 
-  /* 5. Vídeo de abertura sob demanda na Hero (preserva LCP e evita sobreposição) */
-  const heroPlayTrigger = document.querySelector("[data-hero-video]");
-  const heroFrame = document.getElementById("hero-media-frame");
-  if (heroPlayTrigger && heroFrame) {
-    heroPlayTrigger.addEventListener("click", function () {
-      const videoSrc = heroPlayTrigger.getAttribute("data-hero-video");
-      if (!videoSrc) return;
+  /* 5. Reprodução automática dos vídeos (Hero + Portfólio ao entrar na tela) */
+  function playAutoVideo(video) {
+    if (!video) return;
+    const panel = video.closest("[data-video-panel]");
+    if (panel && panel.hidden) return;
 
-      const video = document.createElement("video");
-      video.src = videoSrc;
-      video.poster = "hero-fundo.webp";
-      video.controls = true;
+    const lazySrc = video.getAttribute("data-src");
+    if (lazySrc && !video.getAttribute("src")) {
+      video.src = lazySrc;
+    }
+
+    if (!video.dataset.initialized) {
+      video.muted = true;
+      video.setAttribute("muted", "");
       video.playsInline = true;
       video.setAttribute("playsinline", "");
-      video.preload = "metadata";
-      video.autoplay = true;
+      video.dataset.initialized = "1";
+    }
 
-      heroFrame.replaceChildren(video);
-      video.play().catch(function () {
-        /* Navegador aguarda interação nos controles nativos */
+    const playPromise = video.play();
+    if (playPromise && typeof playPromise.catch === "function") {
+      playPromise.catch(function () {
+        /* Fallback silencioso caso o navegador bloqueie autoplay por economia de energia */
       });
+    }
+  }
+
+  const autoVideos = document.querySelectorAll("video[data-autoplay-video]");
+  const heroVideo = document.querySelector(".hero-video");
+  if (heroVideo) {
+    playAutoVideo(heroVideo);
+  }
+
+  if ("IntersectionObserver" in window && autoVideos.length > 0) {
+    const videoObserver = new IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (entry) {
+          const vid = entry.target;
+          if (entry.isIntersecting) {
+            playAutoVideo(vid);
+          } else if (!vid.paused) {
+            vid.pause();
+          }
+        });
+      },
+      { rootMargin: "200px 0px", threshold: 0.15 }
+    );
+
+    autoVideos.forEach(function (vid) {
+      videoObserver.observe(vid);
+    });
+  } else {
+    autoVideos.forEach(function (vid) {
+      playAutoVideo(vid);
     });
   }
 
@@ -431,43 +464,7 @@
     });
   }
 
-  /* 9. Abas de Vídeo & Facade Sob Demanda (carrega MP4 apenas ao clicar) */
-  function pauseAllLoadedVideos(exceptVideo) {
-    document.querySelectorAll("video").forEach(function (vid) {
-      if (vid !== exceptVideo && !vid.paused) {
-        vid.pause();
-      }
-    });
-  }
-
-  document.querySelectorAll(".video-facade[data-video-src]").forEach(function (facade) {
-    const playBtn = facade.querySelector(".video-play-btn");
-    if (!playBtn) return;
-
-    playBtn.addEventListener("click", function () {
-      const src = facade.getAttribute("data-video-src");
-      const img = facade.querySelector("img");
-      if (!src) return;
-
-      const video = document.createElement("video");
-      video.src = src;
-      if (img && img.getAttribute("src")) {
-        video.poster = img.getAttribute("src");
-      }
-      video.controls = true;
-      video.playsInline = true;
-      video.setAttribute("playsinline", "");
-      video.preload = "metadata";
-      video.autoplay = true;
-
-      pauseAllLoadedVideos(video);
-      facade.replaceChildren(video);
-      video.play().catch(function () {
-        /* Usuário controla via controles nativos */
-      });
-    });
-  });
-
+  /* 9. Abas de Vídeo no Portfólio (alterna e inicia reprodução automática na aba ativa) */
   const videoTabs = document.querySelectorAll("[data-video-tab]");
   const videoPanels = document.querySelectorAll("[data-video-panel]");
   videoTabs.forEach(function (tab) {
@@ -480,11 +477,13 @@
       videoPanels.forEach(function (panel) {
         const isMatch = panel.getAttribute("data-video-panel") === targetKey;
         panel.hidden = !isMatch;
-        if (!isMatch) {
-          const loadedVid = panel.querySelector("video");
-          if (loadedVid && !loadedVid.paused) {
-            loadedVid.pause();
-          }
+        const vid = panel.querySelector("video");
+        if (!vid) return;
+
+        if (isMatch) {
+          playAutoVideo(vid);
+        } else if (!vid.paused) {
+          vid.pause();
         }
       });
     });

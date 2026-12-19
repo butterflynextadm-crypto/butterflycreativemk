@@ -256,11 +256,7 @@
 
         <div class="hero-visual-card">
           <div class="hero-media-frame" id="hero-media-frame">
-            <img src="hero-fundo.webp" alt="Emblema oficial da Butterfly Creative Marketing: borboleta nas cores roxo, azul e laranja simbolizando estratégia, criatividade e transformação" width="1100" height="733" fetchpriority="high" decoding="async">
-            <button class="hero-play-trigger" type="button" data-hero-video="abertura-logo.mp4" aria-label="Assistir animação de abertura da marca Butterfly">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg>
-              Ver abertura (15s)
-            </button>
+            <video class="hero-video" src="abertura-logo.mp4" poster="hero-fundo.webp" autoplay muted loop playsinline preload="metadata" width="1100" height="733" data-autoplay-video aria-label="Animação oficial da marca Butterfly Creative Marketing"></video>
           </div>
           <div class="hero-card-footer">
             <div class="hero-pillar">
@@ -915,24 +911,12 @@
                 <button class="video-tab" type="button" role="tab" aria-selected="false" data-video-tab="misterio">História de mistério</button>
               </div>
 
-              <div class="video-facade is-vertical" data-video-panel="ugc" data-video-src="ugc.mp4">
-                <img src="poster-ugc.jpg" alt="Prévia do exemplo de vídeo vertical em formato UGC" width="240" height="427" loading="lazy" decoding="async">
-                <button class="video-play-btn" type="button" aria-label="Reproduzir vídeo exemplo UGC">
-                  <span class="play-circle" aria-hidden="true">
-                    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><polygon points="7 4 20 12 7 20 7 4"/></svg>
-                  </span>
-                  <span class="play-label">Reproduzir vídeo UGC</span>
-                </button>
+              <div class="video-facade is-vertical" data-video-panel="ugc">
+                <video data-autoplay-video data-src="ugc.mp4" poster="poster-ugc.jpg" muted loop playsinline controls preload="none" width="240" height="427" aria-label="Exemplo de vídeo vertical em formato UGC"></video>
               </div>
 
-              <div class="video-facade is-wide" data-video-panel="misterio" data-video-src="misterio.mp4" hidden>
-                <img src="poster-misterio.jpg" alt="Prévia do exemplo de vídeo narrativo História de Mistério" width="420" height="236" loading="lazy" decoding="async">
-                <button class="video-play-btn" type="button" aria-label="Reproduzir vídeo exemplo História de mistério">
-                  <span class="play-circle" aria-hidden="true">
-                    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><polygon points="7 4 20 12 7 20 7 4"/></svg>
-                  </span>
-                  <span class="play-label">Reproduzir vídeo narrativo</span>
-                </button>
+              <div class="video-facade is-wide" data-video-panel="misterio" hidden>
+                <video data-autoplay-video data-src="misterio.mp4" poster="poster-misterio.jpg" muted loop playsinline controls preload="none" width="420" height="236" aria-label="Exemplo de vídeo narrativo História de mistério"></video>
               </div>
             </article>
 
@@ -944,14 +928,8 @@
               </div>
               <p>Toda marca começa num casulo: expressão visual da metamorfose que une criatividade e tecnologia.</p>
 
-              <div class="video-facade is-wide" data-video-src="transformacao.mp4">
-                <img src="poster-transformacao.jpg" alt="Prévia do filme conceitual da Butterfly: um casulo se transforma em borboleta" width="640" height="360" loading="lazy" decoding="async">
-                <button class="video-play-btn" type="button" aria-label="Reproduzir filme conceitual de transformação da Butterfly">
-                  <span class="play-circle" aria-hidden="true">
-                    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><polygon points="7 4 20 12 7 20 7 4"/></svg>
-                  </span>
-                  <span class="play-label">Assistir filme (15s)</span>
-                </button>
+              <div class="video-facade is-wide">
+                <video data-autoplay-video data-src="transformacao.mp4" poster="poster-transformacao.jpg" muted loop playsinline controls preload="none" width="640" height="360" aria-label="Filme conceitual da Butterfly: um casulo se transforma em borboleta"></video>
               </div>
 
               <p>Produção audiovisual autoral demonstrando a identidade e a visão criativa aplicada aos projetos.</p>
