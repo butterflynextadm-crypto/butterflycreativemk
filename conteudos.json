@@ -1,0 +1,25 @@
+{
+  "atualizadoEm": "2026-12-19",
+  "descricao": "Base estruturada de conteúdos da Butterfly Creative Marketing. Adicione objetos reais ao array 'artigos' (com titulo, categoria, data, resumo e url) para exibi-los automaticamente na Home e em /conteudos/.",
+  "trilhas": [
+    {
+      "id": "ia-aplicada",
+      "tag": "Trilha 01 · IA Aplicada",
+      "titulo": "Inteligência Artificial para Negócios",
+      "resumo": "Guias práticos sobre como escolher casos de uso de IA, preparar a equipe e modernizar processos com segurança."
+    },
+    {
+      "id": "automacao-atendimento",
+      "tag": "Trilha 02 · Operação",
+      "titulo": "Automação e Atendimento Inteligente",
+      "resumo": "Boas práticas para reduzir tempo de resposta, qualificar leads e integrar WhatsApp, formulários e CRM."
+    },
+    {
+      "id": "marketing-conversao",
+      "tag": "Trilha 03 · Crescimento",
+      "titulo": "Marketing, Sites e Conversão",
+      "resumo": "Conteúdos sobre posicionamento, SEO local, páginas que convertem e campanhas estruturadas de tráfego pago."
+    }
+  ],
+  "artigos": []
+}
