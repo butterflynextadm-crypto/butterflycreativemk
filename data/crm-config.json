@@ -1,0 +1,206 @@
+{
+  "productName": "Butterfly CRM AI",
+  "headline": "Inteligência que conecta atendimento, gestão e resultados.",
+  "pricingStatus": "sob-consulta",
+  "pricingNote": "Os valores e limites oficiais dos planos serão publicados após validação comercial. Solicite uma proposta personalizada ou agende uma demonstração.",
+  "mediaAssets": {
+    "desktopDashboard": {
+      "file": "/assets/crm/dashboard-desktop.webp",
+      "available": false,
+      "label": "Dashboard gerencial e painel administrativo (Desktop)"
+    },
+    "desktopKanban": {
+      "file": "/assets/crm/kanban-desktop.webp",
+      "available": false,
+      "label": "Funil comercial e Kanban personalizável (Desktop)"
+    },
+    "desktopAtendimento": {
+      "file": "/assets/crm/atendimento-desktop.webp",
+      "available": false,
+      "label": "Central de atendimento integrada ao WhatsApp e IA (Desktop)"
+    },
+    "tabletView": {
+      "file": "/assets/crm/visao-tablet.webp",
+      "available": false,
+      "label": "Visão responsiva em tablet"
+    },
+    "mobileView": {
+      "file": "/assets/crm/visao-mobile.webp",
+      "available": false,
+      "label": "Acompanhamento em celular"
+    },
+    "demoVideo": {
+      "file": "/assets/crm/demo-crm.mp4",
+      "poster": "/assets/crm/demo-crm-poster.webp",
+      "available": false,
+      "label": "Vídeo demonstrativo oficial do Butterfly CRM AI"
+    }
+  },
+  "moduleGroups": [
+    {
+      "id": "comercial",
+      "title": "Gestão Comercial & Relacionamento",
+      "modules": [
+        {
+          "name": "Dashboard gerencial",
+          "description": "Visão consolidada de atendimentos, oportunidades e acompanhamento da operação.",
+          "status": "Confirmar escopo na demonstração"
+        },
+        {
+          "name": "Painel administrativo",
+          "description": "Centralização de configurações, rotinas internas e governança do ambiente.",
+          "status": "Confirmar escopo na demonstração"
+        },
+        {
+          "name": "Gestão de clientes",
+          "description": "Cadastro estruturado com histórico de interações, dados essenciais e acompanhamento.",
+          "status": "Confirmar escopo na demonstração"
+        },
+        {
+          "name": "Gestão de leads",
+          "description": "Organização de oportunidades desde a captação inicial até o fechamento comercial.",
+          "status": "Confirmar escopo na demonstração"
+        },
+        {
+          "name": "Funil comercial",
+          "description": "Visualização clara das etapas de negociação para evitar oportunidades esquecidas.",
+          "status": "Confirmar escopo na demonstração"
+        },
+        {
+          "name": "Kanban personalizável",
+          "description": "Quadros adaptáveis às fases reais do processo comercial ou operacional da empresa.",
+          "status": "Confirmar escopo na demonstração"
+        }
+      ]
+    },
+    {
+      "id": "atendimento-ia",
+      "title": "Atendimento, WhatsApp & Inteligência Artificial",
+      "modules": [
+        {
+          "name": "Central de atendimento",
+          "description": "Ambiente unificado para coordenar conversas, responsáveis e continuidade do contato.",
+          "status": "Confirmar escopo na demonstração"
+        },
+        {
+          "name": "Integração com WhatsApp",
+          "description": "Conexão comercial ao WhatsApp para organizar atendimentos; custos de números e integrações são de responsabilidade do cliente.",
+          "status": "Conforme contratação"
+        },
+        {
+          "name": "Agenda inteligente",
+          "description": "Apoio à organização de compromissos, retornos e agendamentos com clientes.",
+          "status": "Confirmar escopo na demonstração"
+        },
+        {
+          "name": "Inteligência artificial",
+          "description": "Recursos de IA aplicados à triagem, organização de informações e apoio ao atendimento.",
+          "status": "Conforme contratação"
+        },
+        {
+          "name": "Integrações com ChatGPT e Claude",
+          "description": "Possibilidade de conexão com modelos de IA conforme arquitetura e plano contratado.",
+          "status": "Conforme contratação"
+        },
+        {
+          "name": "Automações empresariais",
+          "description": "Fluxos automatizados para reduzir tarefas repetitivas, follow-ups e encaminhamentos.",
+          "status": "Conforme contratação"
+        }
+      ]
+    },
+    {
+      "id": "gestao-controle",
+      "title": "Financeiro, Operacional & Governança",
+      "modules": [
+        {
+          "name": "Gestão financeira e livro-caixa",
+          "description": "Acompanhamento estruturado de movimentações financeiras integradas à gestão.",
+          "status": "Confirmar escopo na demonstração"
+        },
+        {
+          "name": "Gestão operacional e BPO",
+          "description": "Apoio a rotinas operacionais estruturadas quando aplicável ao modelo da empresa.",
+          "status": "Quando aplicável / sob proposta"
+        },
+        {
+          "name": "Importação de contatos e clientes",
+          "description": "Estrutura para migrar bases autorizadas de contatos com organização inicial.",
+          "status": "Confirmar escopo na demonstração"
+        },
+        {
+          "name": "Relatórios",
+          "description": "Indicadores e acompanhamentos para apoiar decisões comerciais e administrativas.",
+          "status": "Confirmar escopo na demonstração"
+        },
+        {
+          "name": "Gestão de usuários e permissões",
+          "description": "Controle de perfis de acesso conforme responsabilidade de cada integrante da equipe.",
+          "status": "Confirmar escopo na demonstração"
+        },
+        {
+          "name": "Configurações e personalizações",
+          "description": "Ajustes sob medida de campos, etapas e fluxos de acordo com a operação contratante.",
+          "status": "Conforme proposta"
+        }
+      ]
+    }
+  ],
+  "plans": [
+    {
+      "id": "essencial",
+      "name": "Assinatura de Software",
+      "badge": "Sob consulta",
+      "summary": "Estrutura principal do Butterfly CRM AI para organizar leads, atendimento e gestão comercial.",
+      "priceLabel": "Consultar condições de contratação",
+      "ctaLabel": "Solicitar proposta comercial",
+      "ctaHref": "/contato/?solucao=Butterfly+CRM+AI&motivo=proposta",
+      "highlights": [
+        "Assinatura mensal do software conforme escopo validado",
+        "Suporte online para acompanhamento da operação",
+        "Implantação e configuração inicial definidas em proposta",
+        "Expansão modular conforme a necessidade da equipe"
+      ]
+    },
+    {
+      "id": "profissional",
+      "name": "CRM AI + Automação & Implantação",
+      "badge": "Mais procurado para empresas",
+      "featured": true,
+      "summary": "Combina a assinatura do software com configuração de fluxos inteligentes, atendimento estruturado e acompanhamento dedicado.",
+      "priceLabel": "Proposta personalizada",
+      "ctaLabel": "Agendar demonstração",
+      "ctaHref": "/contato/?solucao=Butterfly+CRM+AI&motivo=demonstracao",
+      "highlights": [
+        "Assinatura mensal + implantação e configuração inicial conforme proposta",
+        "Suporte online contínuo",
+        "Atendimento presencial opcional (incorporado à assinatura quando contratado)",
+        "Treinamento presencial disponível com contratação separada"
+      ]
+    },
+    {
+      "id": "sob-medida",
+      "name": "Operação Personalizada",
+      "badge": "Sob medida",
+      "summary": "Projetos com personalizações específicas, múltiplas frentes operacionais ou integrações sob demanda.",
+      "priceLabel": "Avaliação técnica e comercial",
+      "ctaLabel": "Consultar condições de contratação",
+      "ctaHref": "/contato/?solucao=Butterfly+CRM+AI&motivo=condicoes",
+      "highlights": [
+        "Serviços adicionais e personalizações específicas avaliadas em diagnóstico",
+        "Definição clara de integrações e estrutura de atendimento",
+        "Condições comerciais transparentes antes da contratação",
+        "Evolução contínua alinhada ao crescimento do negócio"
+      ]
+    }
+  ],
+  "commercialConditions": [
+    "Assinatura mensal do software estruturada conforme módulos e escopo aprovados em proposta.",
+    "Implantação e configuração inicial definidas de acordo com a complexidade da operação.",
+    "Suporte online incluído conforme condições comerciais vigentes da assinatura.",
+    "Atendimento presencial opcional, com custo incorporado à assinatura mensal quando contratado.",
+    "Treinamento presencial de equipe contratado e cobrado separadamente.",
+    "Custos de WhatsApp — incluindo números adicionais e serviços de integração/API — são de responsabilidade do cliente, conforme contratação.",
+    "Serviços adicionais, integrações externas e personalizações específicas são orçados de forma transparente antes da execução."
+  ]
+}

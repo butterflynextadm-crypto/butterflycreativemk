@@ -1,0 +1,27 @@
+{
+  "brandName": "Butterfly Creative Marketing",
+  "tagline": "Tecnologia, Inteligência Artificial e Marketing Estratégico",
+  "baseUrl": "https://butterflycreativemk.netlify.app",
+  "whatsappNumber": "5564992081180",
+  "whatsappDisplay": "(64) 99208-1180",
+  "instagramHandle": "@butterflycreativemk",
+  "instagramUrl": "https://www.instagram.com/butterflycreativemk",
+  "origin": "Adelândia, Goiás",
+  "coverage": "Atendimento em todo o Brasil",
+  "founder": {
+    "name": "Eliene Moreira da Silva",
+    "role": "Fundadora — Butterfly Creative Marketing",
+    "photoPath": "/assets/equipe/eliene-moreira.webp",
+    "photoAvailable": false
+  },
+  "clientPortal": {
+    "confirmed": false,
+    "externalUrl": "",
+    "hubPath": "/area-do-cliente/"
+  },
+  "crmIntegration": {
+    "enabled": false,
+    "endpoint": "/.netlify/functions/lead-capture",
+    "fallbackNetlifyForm": "avaliacao-butterfly"
+  }
+}

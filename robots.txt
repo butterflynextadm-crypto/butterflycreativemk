@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
+Disallow: /conteudos/modelo-artigo.html
 Sitemap: https://butterflycreativemk.netlify.app/sitemap.xml

@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://butterflycreativemk.netlify.app/</loc>
-    <lastmod>2026-12-19</lastmod>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://butterflycreativemk.netlify.app/conteudos/</loc>
-    <lastmod>2026-12-19</lastmod>
-    <priority>0.8</priority>
-  </url>
+  <url><loc>https://butterflycreativemk.netlify.app/</loc><lastmod>2026-12-26</lastmod><priority>1.0</priority></url>
+  <url><loc>https://butterflycreativemk.netlify.app/butterfly-crm-ai/</loc><lastmod>2026-12-26</lastmod><priority>0.95</priority></url>
+  <url><loc>https://butterflycreativemk.netlify.app/solucoes/consultoria-ia/</loc><lastmod>2026-12-26</lastmod><priority>0.85</priority></url>
+  <url><loc>https://butterflycreativemk.netlify.app/solucoes/assistentes-virtuais/</loc><lastmod>2026-12-26</lastmod><priority>0.85</priority></url>
+  <url><loc>https://butterflycreativemk.netlify.app/solucoes/automacao-de-processos/</loc><lastmod>2026-12-26</lastmod><priority>0.85</priority></url>
+  <url><loc>https://butterflycreativemk.netlify.app/solucoes/desenvolvimento-de-sistemas/</loc><lastmod>2026-12-26</lastmod><priority>0.85</priority></url>
+  <url><loc>https://butterflycreativemk.netlify.app/solucoes/marketing-digital/</loc><lastmod>2026-12-26</lastmod><priority>0.85</priority></url>
+  <url><loc>https://butterflycreativemk.netlify.app/solucoes/gestao-de-redes-sociais/</loc><lastmod>2026-12-26</lastmod><priority>0.8</priority></url>
+  <url><loc>https://butterflycreativemk.netlify.app/solucoes/desenvolvimento-de-sites/</loc><lastmod>2026-12-26</lastmod><priority>0.85</priority></url>
+  <url><loc>https://butterflycreativemk.netlify.app/solucoes/trafego-pago/</loc><lastmod>2026-12-26</lastmod><priority>0.8</priority></url>
+  <url><loc>https://butterflycreativemk.netlify.app/solucoes/conteudo-e-audiovisual/</loc><lastmod>2026-12-26</lastmod><priority>0.8</priority></url>
+  <url><loc>https://butterflycreativemk.netlify.app/portfolio/</loc><lastmod>2026-12-26</lastmod><priority>0.85</priority></url>
+  <url><loc>https://butterflycreativemk.netlify.app/conteudos/</loc><lastmod>2026-12-26</lastmod><priority>0.8</priority></url>
+  <url><loc>https://butterflycreativemk.netlify.app/sobre/</loc><lastmod>2026-12-26</lastmod><priority>0.8</priority></url>
+  <url><loc>https://butterflycreativemk.netlify.app/contato/</loc><lastmod>2026-12-26</lastmod><priority>0.9</priority></url>
+  <url><loc>https://butterflycreativemk.netlify.app/area-do-cliente/</loc><lastmod>2026-12-26</lastmod><priority>0.6</priority></url>
+  <url><loc>https://butterflycreativemk.netlify.app/privacidade/</loc><lastmod>2026-12-26</lastmod><priority>0.4</priority></url>
+  <url><loc>https://butterflycreativemk.netlify.app/termos/</loc><lastmod>2026-12-26</lastmod><priority>0.4</priority></url>
 </urlset>

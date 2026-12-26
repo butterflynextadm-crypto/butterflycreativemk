@@ -1,0 +1,52 @@
+{
+  "atualizadoEm": "2026-12-26",
+  "descricao": "Estrutura editorial da Central de Conteúdos Butterfly Creative Marketing. Adicione objetos reais ao array 'artigos' quando publicados.",
+  "categorias": [
+    {
+      "slug": "inteligencia-artificial",
+      "nome": "Inteligência Artificial",
+      "descricao": "Aplicações práticas de IA para empresas, clínicas, prestadores e equipes comerciais."
+    },
+    {
+      "slug": "automacao-empresarial",
+      "nome": "Automação Empresarial",
+      "descricao": "Como eliminar retrabalho e estruturar processos previsíveis no dia a dia."
+    },
+    {
+      "slug": "crm-e-relacionamento",
+      "nome": "CRM e Relacionamento",
+      "descricao": "Gestão de funil, histórico de clientes e organização comercial com método."
+    },
+    {
+      "slug": "atendimento-inteligente",
+      "nome": "Atendimento Inteligente",
+      "descricao": "Boas práticas de acolhimento ágil, triagem e transbordo humano no WhatsApp."
+    },
+    {
+      "slug": "gestao-empresarial",
+      "nome": "Gestão Empresarial",
+      "descricao": "Processos, indicadores e modernização operacional para PMEs brasileiras."
+    },
+    {
+      "slug": "marketing-digital",
+      "nome": "Marketing Digital",
+      "descricao": "Posicionamento, redes sociais, tráfego pago e autoridade de marca."
+    },
+    {
+      "slug": "tecnologia",
+      "nome": "Tecnologia",
+      "descricao": "Sistemas sob medida, integrações seguras e arquitetura digital moderna."
+    },
+    {
+      "slug": "sites-e-conversao",
+      "nome": "Sites e Conversão",
+      "descricao": "UX, SEO, performance e estrutura de páginas projetadas para gerar oportunidades."
+    },
+    {
+      "slug": "novidades-da-butterfly",
+      "nome": "Novidades da Butterfly",
+      "descricao": "Atualizações institucionais, evoluções de produtos e anúncios oficiais."
+    }
+  ],
+  "artigos": []
+}
