@@ -177,27 +177,52 @@
     });
   }
 
-  /* 6. Animação institucional da borboleta na Hero (pausa fora da tela ou em reduced-motion) */
-  const heroVideo = document.querySelector("video[data-hero-autoplay]");
-  if (heroVideo) {
+  /* 6. Vídeos com reprodução automática inteligente (Hero e Vitrine CRM ao entrar na tela) */
+  function startAutoVideo(vid) {
+    if (!vid) return;
+    const lazySrc = vid.getAttribute("data-src");
+    if (lazySrc && !vid.getAttribute("src")) {
+      vid.src = lazySrc;
+    }
+    if (!vid.dataset.autoInit) {
+      vid.muted = true;
+      vid.setAttribute("muted", "");
+      vid.playsInline = true;
+      vid.setAttribute("playsinline", "");
+      vid.dataset.autoInit = "1";
+    }
+    const p = vid.play();
+    if (p && typeof p.catch === "function") {
+      p.catch(function () {});
+    }
+  }
+
+  const autoViewVideos = document.querySelectorAll("video[data-hero-autoplay], video[data-autoplay-on-view]");
+  if (autoViewVideos.length > 0) {
     if (reducedMotion) {
-      heroVideo.removeAttribute("autoplay");
-      heroVideo.pause();
+      autoViewVideos.forEach(function (v) {
+        v.removeAttribute("autoplay");
+        v.pause();
+      });
     } else if ("IntersectionObserver" in window) {
-      const heroObs = new IntersectionObserver(
+      const autoObs = new IntersectionObserver(
         function (entries) {
           entries.forEach(function (entry) {
+            const vid = entry.target;
             if (entry.isIntersecting) {
-              heroVideo.muted = true;
-              heroVideo.play().catch(function () {});
-            } else if (!heroVideo.paused) {
-              heroVideo.pause();
+              startAutoVideo(vid);
+            } else if (!vid.paused) {
+              vid.pause();
             }
           });
         },
-        { threshold: 0.15 }
+        { rootMargin: "180px 0px", threshold: 0.2 }
       );
-      heroObs.observe(heroVideo);
+      autoViewVideos.forEach(function (v) {
+        autoObs.observe(v);
+      });
+    } else {
+      autoViewVideos.forEach(startAutoVideo);
     }
   }
 
@@ -489,13 +514,10 @@
 
         if (cfg.founder && cfg.founder.photoAvailable && cfg.founder.photoPath) {
           document.querySelectorAll("[data-founder-photo]").forEach(function (frame) {
+            if (frame.querySelector("img")) return;
             const img = document.createElement("img");
             img.src = cfg.founder.photoPath;
             img.alt = "Fotografia profissional de " + (cfg.founder.name || "Eliene Moreira da Silva");
-            img.style.width = "100%";
-            img.style.height = "100%";
-            img.style.objectFit = "cover";
-            frame.style.padding = "0";
             frame.replaceChildren(img);
           });
         }

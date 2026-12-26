@@ -240,10 +240,13 @@
             </div>
           </div>
 
-          <div class="media-slot" data-crm-media-slot="desktopDashboard">
-            <span class="badge badge-dark">Vitrine de Telas Reais</span>
-            <strong style="color:#FFFFFF;font-size:1.05rem;">Dashboard Gerencial — Butterfly CRM AI</strong>
-            <p>Este componente exibe automaticamente a captura real do software assim que o arquivo <code>/assets/crm/dashboard-desktop.webp</code> for fornecido pela equipe. Não exibimos interfaces fictícias como produto real.</p>
+          <div>
+            <div class="crm-phone-showcase">
+              <div class="crm-phone-screen">
+                <video src="/assets/crm/demo-crm.mp4" poster="/assets/crm/demo-crm-poster.webp" autoplay muted loop playsinline controls preload="metadata" width="720" height="1280" data-hero-autoplay aria-label="Vídeo demonstrativo oficial do Butterfly CRM AI"></video>
+              </div>
+            </div>
+            <p style="text-align:center;font-size:0.8rem;color:var(--ink-muted-dark);margin-top:10px;">Tour oficial · Butterfly CRM AI (45s · áudio disponível nos controles)</p>
           </div>
         </div>
       </div>
@@ -287,17 +290,21 @@
         </div>
 
         <div class="card" style="margin-top:24px;" data-reveal>
-          <div class="section-head-split" style="margin-bottom:12px;">
+          <div class="grid-2" style="align-items:center;gap:24px;">
             <div>
-              <span class="badge badge-blue">Vídeo Demonstrativo</span>
-              <h3 style="margin-top:8px;">Tour guiado pelo Butterfly CRM AI</h3>
+              <span class="badge badge-real">Vídeo Oficial Publicado</span>
+              <h3 style="margin-top:10px;">Conheça na prática os fluxos do Butterfly CRM AI</h3>
+              <p style="margin-top:8px;">Assista à apresentação completa de 45 segundos mostrando o funil visual de leads, livro-caixa, integração com Google Calendar, atendimento 24h com IA + WhatsApp Oficial e arquitetura SaaS multiempresa.</p>
+              <div class="btn-group" style="margin-top:18px;">
+                <a class="btn btn-primary btn-sm" href="/contato/?solucao=Butterfly+CRM+AI&motivo=demonstracao">Agendar demonstração ao vivo</a>
+                <a class="btn btn-outline-brand btn-sm" href="#planos">Ver condições comerciais</a>
+              </div>
             </div>
-            <a class="btn btn-primary btn-sm" href="/contato/?solucao=Butterfly+CRM+AI&motivo=demonstracao">Ver ao vivo com especialista</a>
-          </div>
-          <div class="media-slot is-light" data-crm-media-slot="demoVideo" style="min-height:190px;">
-            <strong>Espaço preparado para o vídeo oficial de demonstração do sistema</strong>
-            <code>/assets/crm/demo-crm.mp4</code>
-            <p>Quando o arquivo de vídeo e seu pôster forem adicionados em <code>/assets/crm/</code>, o player sob demanda será exibido automaticamente aqui.</p>
+            <div class="crm-phone-showcase">
+              <div class="crm-phone-screen">
+                <video data-autoplay-on-view data-src="/assets/crm/demo-crm.mp4" poster="/assets/crm/demo-crm-poster.webp" muted loop playsinline controls preload="none" width="720" height="1280" aria-label="Tour oficial do Butterfly CRM AI"></video>
+              </div>
+            </div>
           </div>
         </div>
       </div>

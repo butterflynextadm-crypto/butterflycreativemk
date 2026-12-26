@@ -32,7 +32,7 @@
     "demoVideo": {
       "file": "/assets/crm/demo-crm.mp4",
       "poster": "/assets/crm/demo-crm-poster.webp",
-      "available": false,
+      "available": true,
       "label": "Vídeo demonstrativo oficial do Butterfly CRM AI"
     }
   },

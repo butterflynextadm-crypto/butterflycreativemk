@@ -1617,11 +1617,12 @@ body.is-scrolled .site-header {
 }
 
 .founder-portrait-frame {
+  position: relative;
   border-radius: var(--radius-md);
   overflow: hidden;
   background: linear-gradient(155deg, #0D081D, #1E1342);
   color: var(--ink-on-dark);
-  padding: 24px;
+  padding: 0;
   text-align: center;
   aspect-ratio: 4 / 5;
   max-width: 340px;
@@ -1631,8 +1632,62 @@ body.is-scrolled .site-header {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 12px;
-  border: 1px solid rgba(56, 189, 248, 0.25);
+  border: 1px solid rgba(109, 40, 217, 0.24);
+  box-shadow: var(--shadow-card);
+}
+
+.founder-portrait-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 15%;
+}
+
+.founder-caption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 28px 16px 14px;
+  background: linear-gradient(180deg, transparent 0%, rgba(13, 8, 29, 0.88) 70%);
+  text-align: left;
+}
+
+.founder-caption strong {
+  display: block;
+  font-size: 0.96rem;
+  color: #FFFFFF;
+}
+
+.founder-caption span {
+  display: block;
+  font-size: 0.76rem;
+  color: var(--brand-sky);
+  font-weight: 600;
+}
+
+/* Vitrine vertical 9:16 para vídeo oficial do Butterfly CRM AI */
+.crm-phone-showcase {
+  width: min(100%, 310px);
+  margin-inline: auto;
+  padding: 10px;
+  border-radius: 28px;
+  background: linear-gradient(160deg, rgba(124, 58, 237, 0.35), rgba(13, 8, 29, 0.95) 50%, rgba(56, 189, 248, 0.28));
+  border: 1px solid rgba(56, 189, 248, 0.32);
+  box-shadow: var(--shadow-dark);
+}
+
+.crm-phone-screen {
+  border-radius: 20px;
+  overflow: hidden;
+  background: #07040F;
+  aspect-ratio: 9 / 16;
+}
+
+.crm-phone-screen video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .founder-initials {
